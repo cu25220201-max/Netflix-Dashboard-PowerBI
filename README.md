@@ -32,7 +32,8 @@ This project analyzes Netflix Movies and TV Shows using Power BI.
 
 ## Dashboard
 
-(Add dashboard screenshot here)
+<img width="687" height="387" alt="image" src="https://github.com/user-attachments/assets/b9c1c058-a52c-423f-ab14-6b907c080717" />
+
 
 ## Dataset
 
