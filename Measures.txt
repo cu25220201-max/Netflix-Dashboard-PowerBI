@@ -1,0 +1,35 @@
+Total Titles =
+COUNTROWS('Netflix')
+
+Movies =
+CALCULATE(
+    COUNTROWS('Netflix'),
+    'Netflix'[type] = "Movie"
+)
+
+TV Shows =
+CALCULATE(
+    COUNTROWS('Netflix'),
+    'Netflix'[type] = "TV Show"
+)
+
+Countries =
+DISTINCTCOUNT('Netflix'[country])
+
+Directors =
+DISTINCTCOUNT('Netflix'[director])
+
+Average Release Year =
+AVERAGE('Netflix'[release_year])
+
+Latest Release Year =
+MAX('Netflix'[release_year])
+
+Oldest Release Year =
+MIN('Netflix'[release_year])
+
+Average Duration =
+AVERAGE('Netflix'[Duration])
+
+Total Ratings =
+DISTINCTCOUNT('Netflix'[rating])
